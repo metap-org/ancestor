@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this directory is
 
 `metap-org` is a **root repo of git submodules**, not a monorepo — `metap`, `metap-docs`,
-`metap-lowcode`, `metap-demo-waf`, `metap-themes`, `design-system`, and `platform-ui` are each an
+`metap-lowcode`, `metap-demo-waf`, `metap-themes`, `design-system`, `platform-ui`, and `tenant-manager` are each an
 independent git repo with its own remote/history, linked in here as a submodule (`.gitmodules`).
 There is still no root build file and no cross-repo CI — this repo exists to pin which commit of
 each sibling repo goes together and to hold shared cross-repo docs/scripts, not to build anything
@@ -56,6 +56,7 @@ metap-demo-jira/  Downstream example app #2: Jira-like (dedicated-DB tenant, tab
 waap/            Downstream product (was `metap-demo-waf`): WAAP/Cloudflare-style portal — management-plane + control-plane + edge-plane (+ analytics-plane), see its own CLAUDE.md
 design-system/    `@metap/ui` — Tailwind + Radix + shadcn-style component library (the design-system layer)
 platform-ui/      `@metap/platform-ui` — generic list/form/detail/workflow admin UI, built on `@metap/ui`
+tenant-manager/   Tenancy service for products on `metap`: tenant registry, one database per tenant (roadmap 128)
 metap-themes/     Theme packages (enterprise/fintech/saas/storefront/creative) built on top of `@metap/ui`
 ```
 
