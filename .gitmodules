@@ -22,3 +22,6 @@
 [submodule "metap-control-plane-web"]
 	path = metap-control-plane-web
 	url = git@github.com:metap-org/metap-control-plane-web.git
+[submodule "tenant-manager"]
+	path = tenant-manager
+	url = git@github.com:metap-org/tenant-manager.git
