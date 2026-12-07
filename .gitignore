@@ -17,5 +17,6 @@ target/
 # submodules here until they get one. Remove these two lines once they do.
 /metap-demo-crm/
 /metap-demo-jira/
+mockhub/
 
 dev/
